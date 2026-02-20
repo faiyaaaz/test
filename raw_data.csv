@@ -1,0 +1,13 @@
+order_id,customer_name,age,gender,email,phone,signup_date,order_date,product,category,quantity,price,total_amount,payment_method,delivery_days,customer_rating,country,returned
+1001, John Doe ,25,M,john.doe@gmail.com,01712345678,2022-01-05,05/02/2023,Laptop,Electronics,1,$1200,1200,Credit Card,5,4.5,USA,No
+1002,Jane Smith,?,F,jane_smith@,01987654321,01-13-2022,2023-02-06,Headphones, electronics ,2,150,300,DebitCard,3,5,United States,no
+1003,Ali Khan,34,M,ali.khan@yahoo.com,NULL,2021/11/20,2023/02/07,Smart Phone,Electronics,1,800$,800,Cash,7,4,Pakistan,No
+1004,,45,F,maria@@gmail.com,01800000000,2022-02-30,07-02-2023,Refrigerator,Home Appliance,1, -500 , -500 ,Credit Card,10,2,Bangladesh,Yes
+1005,Chen Wei,999,M,chenwei@email.com,01312312312,2021-12-01,2023-02-08,TV,Electronics,1,45000 BDT,45000,Mobile Banking,4,?,Bangladesh,no
+1006,Anna Müller,29,F,anna.mueller@mail.de,+49 170 1234567,2022-03-15,2023/02/09,Vacuum Cleaner,Home appliance,1,300,300,PayPal,6,4,Germany,No
+1007,John Doe,25,M,john.doe@gmail.com,01712345678,2022-01-05,05/02/2023,Laptop,Electronics,1,$1200,1200,Credit Card,5,4.5,USA,No
+1008,Rahim Uddin,NaN,M,rahim.uddin@gmail.com,01799999999,2021-10-10,2023-02-10,Rice Cooker,home Appliance,2,3500,7000,Cash,2,3.5,Bangladesh,Yes
+1009,Sara Lee,31,F,sara.lee@gmail.com,?,2022-04-01,10-02-2023,Blender,Home Appliance,1,120,120,Credit card,?,4,USA,No
+1010,Omar Faruk,27,M,omar_faruk@gmail.com,01812349876,2022-05-20,2023-13-02,Smartwatch,Electronics,one,200,200,Debit Card,3,4,Bangladesh,False
+1011,Emily Clark,22,F,emily.clark@gmail.com,01612345678,2022-06-01,2023-02-12,Camera,Electronics,1,0,0,Credit Card,1,5,USA,No
+1012,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL
